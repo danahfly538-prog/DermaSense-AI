@@ -355,7 +355,7 @@ with st.sidebar:
     st.divider()
     st.markdown(f"💧 **{'Hydration' if is_en else 'الماء اليوم'}:** `{st.session_state.water_cups} / 8`")
     st.markdown(f"🛒 **{'Cart' if is_en else 'السلة'}:** `{len(st.session_state.cart)}`")
-    st.markdown("🎯 **Model:** `SVM (95.3% Acc)`")
+    st.markdown("🎯 **Model:** `SVM (93.17% Acc)`")
     st.divider()
     if st.button("🚪 Logout / تسجيل الخروج", use_container_width=True):
         st.session_state.user_name = None
@@ -380,7 +380,7 @@ if page_idx == 0:
     with c3:
         st.markdown(f'<div class="metric-card"><div class="metric-value">{len(st.session_state.cart)}</div><div class="metric-title">{"🛍️ Cart Products" if is_en else "🛍️ منتجات في السلة"}</div></div>', unsafe_allow_html=True)
     with c4:
-        st.markdown(f'<div class="metric-card"><div class="metric-value">95.3%</div><div class="metric-title">{"🎯 SVM Model Accuracy" if is_en else "🎯 دقة نموذج SVM"}</div></div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="metric-card"><div class="metric-value">93.17%</div><div class="metric-title">{"🎯 SVM Model Accuracy" if is_en else "🎯 دقة نموذج SVM"}</div></div>', unsafe_allow_html=True)
 
 elif page_idx == 1:
     st.markdown(f"""
@@ -630,7 +630,7 @@ elif page_idx == 6:
             <ul>
                 <li><b>Dataset:</b> Skin Issues Balanced Dataset (3,000 close-up dermatological images across 5 classes).</li>
                 <li><b>Feature Extraction:</b> Pre-trained <code>MobileNetV2</code> extracting visual texture and pore representations.</li>
-                <li><b>Machine Learning Models:</b> Evaluated core course algorithms — <b>Support Vector Machine (SVM)</b> achieved <b>95.33%</b> test accuracy, outperforming <b>Decision Tree</b> (<b>69.50%</b>).</li>
+                <li><b>Machine Learning Models:</b> Evaluated core course algorithms — <b>Support Vector Machine (SVM)</b> achieved <b>93.17%</b> test accuracy, outperforming <b>Decision Tree</b> (<b>74.33%</b>).</li>
             </ul>
         </div>
         """, unsafe_allow_html=True)
@@ -656,7 +656,7 @@ elif page_idx == 6:
             <ul>
                 <li><b>البيانات:</b> 3,000 صورة مقربة وموزونة لـ 5 مشاكل جلدية من منصة Kaggle.</li>
                 <li><b>استخراج الميزات:</b> شبكة <code>MobileNetV2</code> لاستخلاص خصائص نسيج البشرة والمسام.</li>
-                <li><b>نماذج تعلم الآلة:</b> تفوق نموذج <b>SVM</b> بدقة <b>95.33%</b> مقارنة بنموذج <b>Decision Tree</b> (<b>69.50%</b>).</li>
+                <li><b>نماذج تعلم الآلة:</b> تفوق نموذج <b>SVM</b> بدقة <b>93.17%</b> مقارنة بنموذج <b>Decision Tree</b> (<b>74.33%</b>).</li>
             </ul>
         </div>
         """, unsafe_allow_html=True)
